@@ -1,0 +1,9 @@
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+input, button {
+  padding: 10px;
+  margin: 10px;
+}
